@@ -2,7 +2,7 @@
 
 > Junta dezenas de planilhas de lojas, cada uma de um jeito, em uma base única e limpa, com resumo e log de erros, em segundos.
 
-> **Status:** em desenvolvimento. Hoje existe a estrutura do projeto e o gerador de dados fictícios; a consolidação em si (leitura, padronização e relatório) vem nas próximas etapas.
+> **Status:** em desenvolvimento. Hoje existe a estrutura do projeto e o gerador de dados fictícios; a consolidação e a CLI já funcionam; faltam exemplos e demonstração.
 
 <!-- ![Demonstração](docs/img/demo.gif) -->
 
@@ -29,9 +29,36 @@ py -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 python scripts/gerar_dados.py
+python -m consolidador --entrada dados/entrada
 ```
 
-O gerador cria 36 planilhas bagunçadas em `dados/entrada/` e um `_gabarito.json` com os totais esperados. O comando de consolidação (`python -m consolidador`) ainda está em construção.
+O gerador cria 36 planilhas bagunçadas em `dados/entrada/` e um `_gabarito.json` com os totais esperados. O consolidador gera `dados/saida/consolidado_AAAA-MM-DD.xlsx`.
+
+Exemplos:
+```powershell
+python -m consolidador --entrada dados/entrada --saida dados/saida/consolidado.xlsx --formato csv
+python -m consolidador --entrada minhas_planilhas --recursivo
+```
+
+| Parâmetro | Descrição | Padrão |
+|---|---|---|
+| `--entrada`, `-e` | Pasta com as planilhas (obrigatório) | |
+| `--saida`, `-s` | Arquivo Excel de saída | `dados/saida/consolidado_AAAA-MM-DD.xlsx` |
+| `--mapeamento`, `-m` | YAML com os sinônimos de colunas | `config/mapeamento_colunas.yaml` |
+| `--recursivo`, `-r` | Inclui subpastas | desligado |
+| `--formato`, `-f` | `xlsx` (só Excel) ou `csv` (Excel + CSV da base) | `xlsx` |
+
+Códigos de saída: `0` sucesso (arquivos com ERRO ficam registrados no log); `1` nenhuma linha válida ou arquivo de saída aberto no Excel; `2` pasta de entrada ou mapeamento inexistente.
+
+### O que o Excel contém
+| Aba | Conteúdo |
+|---|---|
+| `Base_Consolidada` | Todas as vendas válidas, padronizadas, com arquivo, aba e linha de origem |
+| `Resumo_Loja` | Faturamento, quantidade, nº de vendas e ticket médio por loja, com linha de total |
+| `Resumo_Mes` | Faturamento por loja e mês (ago/2026, set/2026...), com totais |
+| `Log` | Um registro por arquivo: status (OK/AVISO/ERRO), linhas lidas/válidas/descartadas e mensagem |
+
+Cada aba é uma Tabela do Excel (filtros prontos), com cabeçalho congelado e valores em R$.
 
 ## Tecnologias
 Python · pandas · openpyxl · PyYAML · rich · typer · Faker · pytest
@@ -50,6 +77,8 @@ src/consolidador/                # pacote Python
   validador.py                   # regras: colunas obrigatórias, totais, valor_total
   log.py                         # registro por arquivo (OK/AVISO/ERRO)
   consolidacao.py                # orquestra leitura + padronização + validação
+  relatorio.py                   # resumos e escrita do Excel/CSV
+  main.py                        # CLI (typer + rich): python -m consolidador
 tests/                           # testes (pytest)
 ```
 
