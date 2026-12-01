@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import sys
+from contextlib import nullcontext
 import time
 from datetime import date
 from enum import Enum
@@ -67,51 +68,54 @@ def _tabela_log(registros) -> Table:
     return tabela
 
 
-@app.command()
-def executar(
-    entrada: Path = typer.Option(..., "--entrada", "-e", help="Pasta com as planilhas de entrada."),
-    saida: Optional[Path] = typer.Option(
-        None, "--saida", "-s",
-        help="Arquivo Excel de saída. Padrão: dados/saida/consolidado_AAAA-MM-DD.xlsx."),
-    mapeamento: Path = typer.Option(
-        CAMINHO_PADRAO, "--mapeamento", "-m", help="YAML com os sinônimos de colunas."),
-    recursivo: bool = typer.Option(False, "--recursivo", "-r", help="Incluir subpastas."),
-    formato: Formato = typer.Option(
-        Formato.xlsx, "--formato", "-f",
-        help="xlsx gera só o Excel; csv gera o Excel e também o CSV da base."),
-) -> None:
-    """Consolida as planilhas de vendas das lojas em um único Excel (base, resumos e log)."""
-    _configurar_console()
-    console = Console()
-    erro = Console(stderr=True)
+
+def _aguarde(console: Console, mensagem: str):
+    """Spinner no terminal; desligado quando a saída está sendo gravada (SVG)."""
+    return nullcontext() if console.record else console.status(mensagem)
+
+def rodar(
+    entrada: Path,
+    saida: Optional[Path] = None,
+    mapeamento: Path = CAMINHO_PADRAO,
+    recursivo: bool = False,
+    formato: Formato = Formato.xlsx,
+    console: Optional[Console] = None,
+    erro: Optional[Console] = None,
+) -> int:
+    """Executa a consolidação e exibe o resultado em `console`. Devolve o código de saída.
+
+    Os consoles são parâmetros para permitir gravar a saída (ex.: SVG para o README).
+    """
+    console = console or Console()
+    erro = erro or Console(stderr=True)
 
     if not entrada.is_dir():
         erro.print(f"[red]Pasta de entrada não encontrada: {entrada}[/red]")
-        raise typer.Exit(2)
+        return 2
     if not mapeamento.is_file():
         erro.print(f"[red]Arquivo de mapeamento não encontrado: {mapeamento}[/red]")
-        raise typer.Exit(2)
+        return 2
     if saida is None:
         saida = Path("dados/saida") / f"consolidado_{date.today().isoformat()}.xlsx"
 
     console.print(Panel.fit("[bold]Consolidador de Planilhas[/bold]\nRede Sabor da Serra",
                             border_style="cyan"))
     inicio = time.perf_counter()
-    with console.status("Lendo e consolidando as planilhas..."):
+    with _aguarde(console, "Lendo e consolidando as planilhas..."):
         base, registros = consolidar(entrada, recursivo, mapeamento)
 
     console.print(_tabela_log(registros))
 
     gerados: list[Path] = []
     try:
-        with console.status("Gravando os arquivos de saída..."):
+        with _aguarde(console, "Gravando os arquivos de saída..."):
             gerados.append(escrever_excel(base, registros, saida))
             if formato == Formato.csv and not base.empty:
                 gerados.append(escrever_csv(base, saida.with_suffix(".csv")))
     except PermissionError:
         erro.print(f"[red]Não foi possível gravar. Feche o arquivo {saida} no Excel "
                    "e rode de novo.[/red]")
-        raise typer.Exit(1)
+        return 1
     duracao = time.perf_counter() - inicio
 
     contagem = {s: sum(r.status == s for r in registros) for s in CORES_STATUS}
@@ -129,7 +133,28 @@ def executar(
 
     if base.empty:
         erro.print("[red]Nenhuma linha válida foi encontrada. Veja a aba Log do Excel.[/red]")
-        raise typer.Exit(1)
+        return 1
+    return 0
+
+
+@app.command()
+def executar(
+    entrada: Path = typer.Option(..., "--entrada", "-e", help="Pasta com as planilhas de entrada."),
+    saida: Optional[Path] = typer.Option(
+        None, "--saida", "-s",
+        help="Arquivo Excel de saída. Padrão: dados/saida/consolidado_AAAA-MM-DD.xlsx."),
+    mapeamento: Path = typer.Option(
+        CAMINHO_PADRAO, "--mapeamento", "-m", help="YAML com os sinônimos de colunas."),
+    recursivo: bool = typer.Option(False, "--recursivo", "-r", help="Incluir subpastas."),
+    formato: Formato = typer.Option(
+        Formato.xlsx, "--formato", "-f",
+        help="xlsx gera só o Excel; csv gera o Excel e também o CSV da base."),
+) -> None:
+    """Consolida as planilhas de vendas das lojas em um único Excel (base, resumos e log)."""
+    _configurar_console()
+    codigo = rodar(entrada, saida, mapeamento, recursivo, formato)
+    if codigo:
+        raise typer.Exit(codigo)
 
 
 def main() -> None:
