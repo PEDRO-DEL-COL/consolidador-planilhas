@@ -23,7 +23,7 @@ A Rede Sabor da Serra (fictícia) tem 12 padarias. Todo mês cada loja manda uma
 
 ## Como usar
 ```powershell
-git clone https://github.com/SEU-USUARIO/consolidador-planilhas.git
+git clone https://github.com/PEDRO-DEL-COL/consolidador-planilhas.git
 cd consolidador-planilhas
 py -m venv .venv
 .venv\Scripts\activate
@@ -44,6 +44,8 @@ dados/saida/                     # resultado (ignorado pelo git)
 docs/SPEC.md                     # especificação
 scripts/gerar_dados.py           # gerador de dados fictícios
 src/consolidador/                # pacote Python
+  mapeamento.py                  # normalização de nomes e sinônimos de colunas
+  leitor.py                      # leitura crua das planilhas (xlsx/xls/csv)
 tests/                           # testes (pytest)
 ```
 
