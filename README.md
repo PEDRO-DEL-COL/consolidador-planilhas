@@ -46,6 +46,10 @@ scripts/gerar_dados.py           # gerador de dados fictícios
 src/consolidador/                # pacote Python
   mapeamento.py                  # normalização de nomes e sinônimos de colunas
   leitor.py                      # leitura crua das planilhas (xlsx/xls/csv)
+  padronizador.py                # conversão de números, datas, textos e nomes de coluna
+  validador.py                   # regras: colunas obrigatórias, totais, valor_total
+  log.py                         # registro por arquivo (OK/AVISO/ERRO)
+  consolidacao.py                # orquestra leitura + padronização + validação
 tests/                           # testes (pytest)
 ```
 
