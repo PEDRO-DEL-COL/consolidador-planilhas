@@ -1,0 +1,41 @@
+# Mapeamento de nomes de coluna -> coluna padrão.
+# A comparação deve ignorar maiúsculas/minúsculas, acentos e espaços nas pontas
+# (por isso "Preço" e "PRECO " valem o mesmo sinônimo).
+#
+# Regra de valor: `valor_total` e `preco_unitario` são opcionais isoladamente,
+# mas UM DOS DOIS precisa existir (junto com `quantidade`). Se faltar
+# `valor_total`, ele é calculado como quantidade x preco_unitario.
+# `loja` pode faltar: nesse caso é deduzida do nome do arquivo (vendas_loja07_...).
+colunas:
+  data:
+    tipo: date
+    obrigatoria: true
+    sinonimos: [Data, Dt. Venda, DATA_VENDA, Dia]
+  loja:
+    tipo: str
+    obrigatoria: false   # vem do nome do arquivo quando ausente
+    sinonimos: [Loja, Filial, Unidade]
+  produto:
+    tipo: str
+    obrigatoria: true
+    sinonimos: [Produto, Descrição, Item, DESC_PRODUTO]
+  categoria:
+    tipo: str
+    obrigatoria: false
+    sinonimos: [Categoria, Grupo, Seção]
+  quantidade:
+    tipo: float
+    obrigatoria: true
+    sinonimos: [Qtd, Quantidade, QTDE]
+  preco_unitario:
+    tipo: float
+    obrigatoria: false   # ver regra de valor acima
+    sinonimos: [Preço, Vlr Unit, Valor Unitário]
+  valor_total:
+    tipo: float
+    obrigatoria: false   # ver regra de valor acima
+    sinonimos: [Total, Valor, Vlr Total]
+  vendedor:
+    tipo: str
+    obrigatoria: false
+    sinonimos: [Vendedor, Atendente, Operador]

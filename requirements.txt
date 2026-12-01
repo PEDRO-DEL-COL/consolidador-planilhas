@@ -1,0 +1,9 @@
+pandas>=2.2
+openpyxl>=3.1
+xlrd>=2.0.1
+pyyaml>=6.0
+rich>=13.7
+typer>=0.12
+faker>=25.0
+pytest>=8.0
+-e .
