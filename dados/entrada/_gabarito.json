@@ -1,0 +1,552 @@
+{
+  "seed": 42,
+  "arquivos": {
+    "vendas_loja01_2026-08.xlsx": {
+      "status": "OK",
+      "loja": "Loja 01",
+      "mes": "2026-08",
+      "linhas_validas": 79,
+      "total": 4315.12,
+      "variacoes": [
+        "perfil_A",
+        "titulo_3",
+        "num_br",
+        "data_serial",
+        "linha_total"
+      ]
+    },
+    "vendas_loja01_2026-09.xlsx": {
+      "status": "OK",
+      "loja": "Loja 01",
+      "mes": "2026-09",
+      "linhas_validas": 64,
+      "total": 3507.67,
+      "variacoes": [
+        "perfil_B",
+        "num_float",
+        "data_nativa",
+        "linhas_vazias",
+        "sem_loja",
+        "sem_vendedor",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja01_2026-10.csv": {
+      "status": "OK",
+      "loja": "Loja 01",
+      "mes": "2026-10",
+      "linhas_validas": 45,
+      "total": 3097.09,
+      "variacoes": [
+        "perfil_C",
+        "titulo_2",
+        "num_br",
+        "data_texto_br",
+        "linha_total",
+        "csv"
+      ]
+    },
+    "vendas_loja02_2026-08.xlsx": {
+      "status": "OK",
+      "loja": "Loja 02",
+      "mes": "2026-08",
+      "linhas_validas": 62,
+      "total": 3434.67,
+      "variacoes": [
+        "perfil_D",
+        "titulo_4",
+        "num_us",
+        "data_texto_iso",
+        "linhas_vazias",
+        "loja_espacos",
+        "sem_valor_total"
+      ]
+    },
+    "vendas_loja02_2026-09.xlsx": {
+      "status": "OK",
+      "loja": "Loja 02",
+      "mes": "2026-09",
+      "linhas_validas": 40,
+      "total": 2225.85,
+      "variacoes": [
+        "perfil_A",
+        "num_rs",
+        "data_texto_br",
+        "linha_total",
+        "sem_loja",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja02_2026-10.xlsx": {
+      "status": "OK",
+      "loja": "Loja 02",
+      "mes": "2026-10",
+      "linhas_validas": 57,
+      "total": 3000.54,
+      "variacoes": [
+        "perfil_C",
+        "titulo_3",
+        "num_float",
+        "data_serial",
+        "linhas_vazias",
+        "sem_vendedor"
+      ]
+    },
+    "vendas_loja03_2026-08.xlsx": {
+      "status": "OK",
+      "loja": "Loja 03",
+      "mes": "2026-08",
+      "linhas_validas": 50,
+      "total": 3193.4,
+      "variacoes": [
+        "perfil_B",
+        "titulo_2",
+        "num_br",
+        "data_nativa",
+        "linha_total",
+        "sem_vendedor"
+      ]
+    },
+    "vendas_loja03_2026-09.xlsx": {
+      "status": "AVISO",
+      "loja": "Loja 03",
+      "mes": "2026-09",
+      "linhas_validas": 45,
+      "total": 2331.18,
+      "variacoes": [
+        "perfil_D",
+        "num_float",
+        "data_texto_br",
+        "sem_loja",
+        "divergencia",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja03_2026-10.xlsx": {
+      "status": "OK",
+      "loja": "Loja 03",
+      "mes": "2026-10",
+      "linhas_validas": 44,
+      "total": 2757.99,
+      "variacoes": [
+        "perfil_A",
+        "titulo_4",
+        "num_us",
+        "data_serial",
+        "linha_total",
+        "linhas_vazias"
+      ]
+    },
+    "vendas_loja04_2026-08.csv": {
+      "status": "OK",
+      "loja": "Loja 04",
+      "mes": "2026-08",
+      "linhas_validas": 73,
+      "total": 3993.35,
+      "variacoes": [
+        "perfil_B",
+        "titulo_3",
+        "num_br",
+        "data_texto_br",
+        "linhas_vazias",
+        "sem_loja",
+        "sem_vendedor",
+        "csv"
+      ]
+    },
+    "vendas_loja04_2026-09.xlsx": {
+      "status": "OK",
+      "loja": "Loja 04",
+      "mes": "2026-09",
+      "linhas_validas": 59,
+      "total": 4182.17,
+      "variacoes": [
+        "perfil_C",
+        "num_rs",
+        "data_texto_iso",
+        "linha_total",
+        "loja_espacos",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja04_2026-10.xlsx": {
+      "status": "OK",
+      "loja": "Loja 04",
+      "mes": "2026-10",
+      "linhas_validas": 57,
+      "total": 3456.67,
+      "variacoes": [
+        "perfil_D",
+        "titulo_2",
+        "num_float",
+        "data_nativa"
+      ]
+    },
+    "vendas_loja05_2026-08.xlsx": {
+      "status": "OK",
+      "loja": "Loja 05",
+      "mes": "2026-08",
+      "linhas_validas": 43,
+      "total": 2094.62,
+      "variacoes": [
+        "perfil_A",
+        "titulo_4",
+        "num_br",
+        "data_texto_iso",
+        "linha_total",
+        "linhas_vazias",
+        "sem_loja"
+      ]
+    },
+    "vendas_loja05_2026-09.xlsx": {
+      "status": "ERRO",
+      "loja": "Loja 05",
+      "mes": "2026-09",
+      "linhas_validas": 0,
+      "total": 0.0,
+      "variacoes": [
+        "corrompido"
+      ]
+    },
+    "vendas_loja05_2026-10.xlsx": {
+      "status": "OK",
+      "loja": "Loja 05",
+      "mes": "2026-10",
+      "linhas_validas": 63,
+      "total": 3165.11,
+      "variacoes": [
+        "perfil_C",
+        "titulo_3",
+        "num_us",
+        "data_nativa",
+        "linha_total"
+      ]
+    },
+    "vendas_loja06_2026-08.xlsx": {
+      "status": "OK",
+      "loja": "Loja 06",
+      "mes": "2026-08",
+      "linhas_validas": 66,
+      "total": 3547.2,
+      "variacoes": [
+        "perfil_D",
+        "num_br",
+        "data_texto_br",
+        "linhas_vazias",
+        "sem_loja",
+        "sem_vendedor"
+      ]
+    },
+    "vendas_loja06_2026-09.csv": {
+      "status": "OK",
+      "loja": "Loja 06",
+      "mes": "2026-09",
+      "linhas_validas": 46,
+      "total": 2139.8,
+      "variacoes": [
+        "perfil_A",
+        "titulo_4",
+        "num_br",
+        "data_texto_iso",
+        "linha_total",
+        "csv",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja06_2026-10.xlsx": {
+      "status": "OK",
+      "loja": "Loja 06",
+      "mes": "2026-10",
+      "linhas_validas": 74,
+      "total": 4079.57,
+      "variacoes": [
+        "perfil_B",
+        "titulo_2",
+        "num_rs",
+        "data_serial",
+        "sem_loja",
+        "sem_valor_total",
+        "sem_vendedor"
+      ]
+    },
+    "vendas_loja07_2026-08.xlsx": {
+      "status": "OK",
+      "loja": "Loja 07",
+      "mes": "2026-08",
+      "linhas_validas": 70,
+      "total": 4702.46,
+      "variacoes": [
+        "perfil_C",
+        "titulo_3",
+        "num_float",
+        "data_nativa",
+        "linha_total",
+        "linhas_vazias"
+      ]
+    },
+    "vendas_loja07_2026-09.xlsx": {
+      "status": "OK",
+      "loja": "Loja 07",
+      "mes": "2026-09",
+      "linhas_validas": 52,
+      "total": 3379.3,
+      "variacoes": [
+        "perfil_A",
+        "num_us",
+        "data_texto_br",
+        "loja_espacos",
+        "sem_vendedor",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja07_2026-10.xlsx": {
+      "status": "OK",
+      "loja": "Loja 07",
+      "mes": "2026-10",
+      "linhas_validas": 68,
+      "total": 3883.01,
+      "variacoes": [
+        "perfil_D",
+        "titulo_4",
+        "num_br",
+        "data_serial",
+        "linha_total",
+        "linhas_vazias"
+      ]
+    },
+    "vendas_loja08_2026-08.xlsx": {
+      "status": "OK",
+      "loja": "Loja 08",
+      "mes": "2026-08",
+      "linhas_validas": 45,
+      "total": 3264.51,
+      "variacoes": [
+        "perfil_B",
+        "titulo_2",
+        "num_float",
+        "data_texto_iso",
+        "sem_loja",
+        "sem_vendedor"
+      ]
+    },
+    "vendas_loja08_2026-09.xlsx": {
+      "status": "OK",
+      "loja": "Loja 08",
+      "mes": "2026-09",
+      "linhas_validas": 53,
+      "total": 2820.77,
+      "variacoes": [
+        "perfil_C",
+        "num_rs",
+        "data_nativa",
+        "linha_total",
+        "linhas_vazias",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja08_2026-10.csv": {
+      "status": "OK",
+      "loja": "Loja 08",
+      "mes": "2026-10",
+      "linhas_validas": 55,
+      "total": 3178.88,
+      "variacoes": [
+        "perfil_D",
+        "titulo_3",
+        "num_br",
+        "data_texto_br",
+        "csv"
+      ]
+    },
+    "vendas_loja09_2026-08.csv": {
+      "status": "OK",
+      "loja": "Loja 09",
+      "mes": "2026-08",
+      "linhas_validas": 68,
+      "total": 4192.27,
+      "variacoes": [
+        "perfil_A",
+        "num_br",
+        "data_texto_iso",
+        "linha_total",
+        "linhas_vazias",
+        "sem_loja",
+        "csv"
+      ]
+    },
+    "vendas_loja09_2026-09.xlsx": {
+      "status": "OK",
+      "loja": "Loja 09",
+      "mes": "2026-09",
+      "linhas_validas": 72,
+      "total": 4068.77,
+      "variacoes": [
+        "perfil_B",
+        "titulo_4",
+        "num_us",
+        "data_serial",
+        "linha_total",
+        "sem_valor_total",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja09_2026-10.xlsx": {
+      "status": "OK",
+      "loja": "Loja 09",
+      "mes": "2026-10",
+      "linhas_validas": 54,
+      "total": 3037.67,
+      "variacoes": [
+        "perfil_C",
+        "titulo_2",
+        "num_float",
+        "data_nativa",
+        "linha_total",
+        "sem_loja",
+        "sem_vendedor"
+      ]
+    },
+    "vendas_loja10_2026-08.xlsx": {
+      "status": "AVISO",
+      "loja": "Loja 10",
+      "mes": "2026-08",
+      "linhas_validas": 58,
+      "total": 3028.09,
+      "variacoes": [
+        "perfil_D",
+        "titulo_3",
+        "num_rs",
+        "data_texto_br",
+        "linhas_vazias",
+        "divergencia"
+      ]
+    },
+    "vendas_loja10_2026-09.xlsx": {
+      "status": "OK",
+      "loja": "Loja 10",
+      "mes": "2026-09",
+      "linhas_validas": 58,
+      "total": 3527.29,
+      "variacoes": [
+        "perfil_A",
+        "num_float",
+        "data_serial",
+        "linha_total",
+        "loja_espacos",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja10_2026-10.xlsx": {
+      "status": "OK",
+      "loja": "Loja 10",
+      "mes": "2026-10",
+      "linhas_validas": 48,
+      "total": 2777.73,
+      "variacoes": [
+        "perfil_B",
+        "titulo_4",
+        "num_br",
+        "data_nativa",
+        "linhas_vazias",
+        "sem_loja",
+        "sem_vendedor"
+      ]
+    },
+    "vendas_loja11_2026-08.xlsx": {
+      "status": "OK",
+      "loja": "Loja 11",
+      "mes": "2026-08",
+      "linhas_validas": 52,
+      "total": 2920.6,
+      "variacoes": [
+        "perfil_C",
+        "titulo_2",
+        "num_us",
+        "data_texto_iso",
+        "linha_total"
+      ]
+    },
+    "vendas_loja11_2026-09.xlsx": {
+      "status": "OK",
+      "loja": "Loja 11",
+      "mes": "2026-09",
+      "linhas_validas": 49,
+      "total": 2904.56,
+      "variacoes": [
+        "perfil_D",
+        "num_br",
+        "data_serial",
+        "linhas_vazias",
+        "sem_vendedor",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja11_2026-10.xlsx": {
+      "status": "ERRO",
+      "loja": "Loja 11",
+      "mes": "2026-10",
+      "linhas_validas": 0,
+      "total": 0.0,
+      "variacoes": [
+        "perfil_A",
+        "titulo_3",
+        "num_float",
+        "sem_coluna_data"
+      ]
+    },
+    "vendas_loja12_2026-08.xlsx": {
+      "status": "OK",
+      "loja": "Loja 12",
+      "mes": "2026-08",
+      "linhas_validas": 40,
+      "total": 2594.54,
+      "variacoes": [
+        "perfil_B",
+        "num_rs",
+        "data_texto_br",
+        "linha_total",
+        "sem_loja",
+        "sem_vendedor"
+      ]
+    },
+    "vendas_loja12_2026-09.csv": {
+      "status": "OK",
+      "loja": "Loja 12",
+      "mes": "2026-09",
+      "linhas_validas": 41,
+      "total": 2637.15,
+      "variacoes": [
+        "perfil_C",
+        "titulo_2",
+        "num_br",
+        "data_texto_iso",
+        "linhas_vazias",
+        "csv",
+        "ordem_trocada"
+      ]
+    },
+    "vendas_loja12_2026-10.xlsx": {
+      "status": "OK",
+      "loja": "Loja 12",
+      "mes": "2026-10",
+      "linhas_validas": 78,
+      "total": 4682.15,
+      "variacoes": [
+        "perfil_D",
+        "titulo_4",
+        "num_float",
+        "data_serial",
+        "linha_total",
+        "sem_valor_total"
+      ]
+    }
+  },
+  "resumo": {
+    "arquivos": 36,
+    "ok": 32,
+    "aviso": 2,
+    "erro": 2,
+    "linhas_validas": 1928,
+    "total_geral_validos": 112121.75
+  }
+}

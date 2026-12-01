@@ -1,0 +1,49 @@
+﻿RELATÓRIO DE VENDAS – LOJA 01
+Rede Sabor da Serra
+DATA_VENDA;UNIDADE;DESC_PRODUTO;SEÇÃO;QTDE;VALOR UNITÁRIO;VALOR;ATENDENTE
+01/10/2026;Loja 01;Pão de queijo (unid.);Salgados;5;3,72;18,60;Yan
+03/10/2026;Loja 01;Empada de frango;Salgados;12;7,51;90,12;Benicio
+04/10/2026;Loja 01;Refrigerante lata;Bebidas;3;5,86;17,58;Yan
+04/10/2026;Loja 01;Empada de frango;Salgados;12;7,51;90,12;Yan
+05/10/2026;Loja 01;Café expresso;Bebidas;5;6,22;31,10;Yan
+05/10/2026;Loja 01;Empada de frango;Salgados;11;7,51;82,61;Benicio
+06/10/2026;Loja 01;Café expresso;Bebidas;8;6,22;49,76;Benicio
+06/10/2026;Loja 01;Pão francês (kg);Pães;7;18,33;128,31;Yan
+08/10/2026;Loja 01;Pão francês (kg);Pães;10;18,33;183,30;Henry Gabriel
+09/10/2026;Loja 01;Suco de laranja;Bebidas;7;8,70;60,90;Yan
+09/10/2026;Loja 01;Refrigerante lata;Bebidas;5;5,86;29,30;Yan
+09/10/2026;Loja 01;Refrigerante lata;Bebidas;8;5,86;46,88;Henry Gabriel
+10/10/2026;Loja 01;Pão francês (kg);Pães;12;18,33;219,96;Benicio
+10/10/2026;Loja 01;Pastel de queijo;Salgados;10;9,51;95,10;Yan
+13/10/2026;Loja 01;Pão de queijo (unid.);Salgados;5;3,72;18,60;Yan
+14/10/2026;Loja 01;Refrigerante lata;Bebidas;5;5,86;29,30;Benicio
+14/10/2026;Loja 01;Pão de forma;Pães;12;9,38;112,56;Benicio
+14/10/2026;Loja 01;Café expresso;Bebidas;9;6,22;55,98;Henry Gabriel
+14/10/2026;Loja 01;Bolo de cenoura (fatia);Bolos;5;8,28;41,40;Yan
+15/10/2026;Loja 01;Baguete;Pães;6;7,08;42,48;Benicio
+15/10/2026;Loja 01;Pão de queijo (unid.);Salgados;6;3,72;22,32;Yan
+15/10/2026;Loja 01;Sonho;Doces;2;7,84;15,68;Benicio
+16/10/2026;Loja 01;Bolo de fubá;Bolos;5;20,02;100,10;Yan
+18/10/2026;Loja 01;Pão de queijo (unid.);Salgados;8;3,72;29,76;Benicio
+18/10/2026;Loja 01;Baguete;Pães;5;7,08;35,40;Benicio
+19/10/2026;Loja 01;Suco de laranja;Bebidas;6;8,70;52,20;Yan
+20/10/2026;Loja 01;Coxinha;Salgados;10;8,52;85,20;Henry Gabriel
+21/10/2026;Loja 01;Sonho;Doces;2;7,84;15,68;Yan
+21/10/2026;Loja 01;Torta de limão (fatia);Doces;8;10,39;83,12;Yan
+21/10/2026;Loja 01;Sonho;Doces;2;7,84;15,68;Yan
+22/10/2026;Loja 01;Coxinha;Salgados;12;8,52;102,24;Yan
+22/10/2026;Loja 01;Baguete;Pães;11;7,08;77,88;Henry Gabriel
+25/10/2026;Loja 01;Coxinha;Salgados;12;8,52;102,24;Benicio
+25/10/2026;Loja 01;Pão de forma;Pães;9;9,38;84,42;Benicio
+25/10/2026;Loja 01;Pastel de queijo;Salgados;1;9,51;9,51;Henry Gabriel
+26/10/2026;Loja 01;Bolo de cenoura (fatia);Bolos;4;8,28;33,12;Benicio
+27/10/2026;Loja 01;Coxinha;Salgados;7;8,52;59,64;Yan
+28/10/2026;Loja 01;Bolo de fubá;Bolos;8;20,02;160,16;Henry Gabriel
+29/10/2026;Loja 01;Empada de frango;Salgados;7;7,51;52,57;Benicio
+29/10/2026;Loja 01;Pão de queijo (unid.);Salgados;10;3,72;37,20;Yan
+30/10/2026;Loja 01;Coxinha;Salgados;8;8,52;68,16;Henry Gabriel
+30/10/2026;Loja 01;Coxinha;Salgados;8;8,52;68,16;Henry Gabriel
+30/10/2026;Loja 01;Pão francês (kg);Pães;5;18,33;91,65;Benicio
+31/10/2026;Loja 01;Suco de laranja;Bebidas;12;8,70;104,40;Henry Gabriel
+31/10/2026;Loja 01;Pão francês (kg);Pães;8;18,33;146,64;Henry Gabriel
+;;Total;;;;3.097,09;

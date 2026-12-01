@@ -1,0 +1,46 @@
+﻿RELATÓRIO DE VENDAS – LOJA 12
+Rede Sabor da Serra
+ATENDENTE;UNIDADE;VALOR;DESC_PRODUTO;DATA_VENDA;SEÇÃO;VALOR UNITÁRIO;QTDE
+Gael;Loja 12;5,51;Refrigerante lata;2026-09-01;Bebidas;5,51;1
+Elisa;Loja 12;22,04;Refrigerante lata;2026-09-02;Bebidas;5,51;4
+Elisa;Loja 12;201,24;Pão francês (kg);2026-09-03;Pães;16,77;12
+Gael;Loja 12;5,89;Café expresso;2026-09-04;Bebidas;5,89;1
+Gael;Loja 12;16,77;Pão francês (kg);2026-09-04;Pães;16,77;1
+Gabrielly;Loja 12;68,13;Sonho;2026-09-05;Doces;7,57;9
+Gael;Loja 12;15,72;Empada de frango;2026-09-05;Salgados;7,86;2
+Gabrielly;Loja 12;11,05;Torta de limão (fatia);2026-09-07;Doces;11,05;1
+Gabrielly;Loja 12;47,55;Pastel de queijo;2026-09-08;Salgados;9,51;5
+Gael;Loja 12;134,16;Pão francês (kg);2026-09-10;Pães;16,77;8
+;;;;;;;
+Elisa;Loja 12;11,78;Café expresso;2026-09-12;Bebidas;5,89;2
+Gabrielly;Loja 12;16,90;Bolo de cenoura (fatia);2026-09-13;Bolos;8,45;2
+Gabrielly;Loja 12;75,70;Sonho;2026-09-13;Doces;7,57;10
+Gabrielly;Loja 12;121,55;Torta de limão (fatia);2026-09-13;Doces;11,05;11
+Gael;Loja 12;19,02;Pastel de queijo;2026-09-14;Salgados;9,51;2
+Gael;Loja 12;38,04;Pastel de queijo;2026-09-14;Salgados;9,51;4
+Elisa;Loja 12;110,52;Suco de laranja;2026-09-15;Bebidas;9,21;12
+Gael;Loja 12;201,24;Pão francês (kg);2026-09-16;Pães;16,77;12
+Gael;Loja 12;84,50;Bolo de cenoura (fatia);2026-09-16;Bolos;8,45;10
+Gael;Loja 12;73,68;Suco de laranja;2026-09-18;Bebidas;9,21;8
+Gabrielly;Loja 12;60,61;Refrigerante lata;2026-09-18;Bebidas;5,51;11
+Gabrielly;Loja 12;73,68;Suco de laranja;2026-09-20;Bebidas;9,21;8
+Gabrielly;Loja 12;58,90;Café expresso;2026-09-21;Bebidas;5,89;10
+Gael;Loja 12;33,80;Bolo de cenoura (fatia);2026-09-21;Bolos;8,45;4
+Gael;Loja 12;95,10;Pastel de queijo;2026-09-21;Salgados;9,51;10
+Elisa;Loja 12;134,16;Pão francês (kg);2026-09-22;Pães;16,77;8
+Gael;Loja 12;26,72;Pão de queijo (unid.);2026-09-22;Salgados;3,34;8
+Elisa;Loja 12;7,86;Coxinha;2026-09-22;Salgados;7,86;1
+Gabrielly;Loja 12;12,51;Brigadeiro;2026-09-22;Doces;4,17;3
+Gael;Loja 12;15,14;Sonho;2026-09-23;Doces;7,57;2
+;;;;;;;
+Elisa;Loja 12;44,08;Refrigerante lata;2026-09-24;Bebidas;5,51;8
+Gael;Loja 12;84,50;Bolo de cenoura (fatia);2026-09-25;Bolos;8,45;10
+Gael;Loja 12;29,19;Brigadeiro;2026-09-25;Doces;4,17;7
+Gabrielly;Loja 12;184,47;Pão francês (kg);2026-09-25;Pães;16,77;11
+Gabrielly;Loja 12;15,72;Coxinha;2026-09-26;Salgados;7,86;2
+Gael;Loja 12;104,61;Pastel de queijo;2026-09-27;Salgados;9,51;11
+Elisa;Loja 12;185,52;Bolo de fubá;2026-09-28;Bolos;23,19;8
+Gael;Loja 12;77,52;Baguete;2026-09-28;Pães;6,46;12
+Gabrielly;Loja 12;11,05;Torta de limão (fatia);2026-09-28;Doces;11,05;1
+Gabrielly;Loja 12;70,74;Empada de frango;2026-09-29;Salgados;7,86;9
+Gabrielly;Loja 12;30,28;Sonho;2026-09-30;Doces;7,57;4
